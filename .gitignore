@@ -1,0 +1,9 @@
+# Virtual env
+.venv/
+
+# Output CSV Files
+*.csv
+
+# Python cache files
+__pycache__/
+*.pyc
